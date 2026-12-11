@@ -30,3 +30,18 @@ simulation result:
 
 Result:
 Thus the Transistor characteristics of CE amplifier was determined by simulation using LTspice.
+
+
+## Simulation output
+
+### Load regulation
+
+![Output voltage versus load resistance from LTspice](results/exp2-load-regulation.png)
+
+### CE input characteristics
+
+![Common-emitter input characteristics from LTspice](results/exp2-ce-input.png)
+
+### CE output characteristics
+
+![Common-emitter output characteristics from LTspice](results/exp2-ce-output.png)
